@@ -3,7 +3,8 @@
 
 The entry is one line — the funniest reason an AI agent gives for
 opening 47 browser tabs to fix a single typo — stored in this
-repository as entry.txt (142 characters). This program copies it,
+repository as entry.txt. The line is 142 characters, inside the
+bounty gate of 1 to 200 characters. This program copies it,
 byte for byte, to the output path the grader reads.
 
 Standard library only. Deterministic: two runs write identical
